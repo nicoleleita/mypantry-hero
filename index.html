@@ -116,8 +116,8 @@
     .tier { background: #fff; border-radius: 16px; padding: 30px; border: 1px solid #e3edeb; }
     .tier.premium { border: 2px solid var(--leaf); position: relative; }
     .tier.premium::before {
-      content: "Most value"; position: absolute; top: -14px; left: 24px;
-      background: var(--leaf); color: #fff; font-weight: 800; font-size: 0.8em;
+      content: "More meals"; position: absolute; top: -14px; left: 24px;
+      background: var(--leaf); color: var(--ink-teal); font-weight: 800; font-size: 0.8em;
       padding: 4px 12px; border-radius: 999px;
     }
     .tier h3 { margin: 0 0 4px; color: var(--ink-teal); font-size: 1.3em; }
@@ -125,22 +125,6 @@
     .tier ul { margin: 0; padding-left: 20px; color: var(--muted); }
     .tier li { margin-bottom: 8px; }
  
-    /* Waitlist */
-    .waitlist { background: var(--sea); color: #fff; text-align: center; }
-    .waitlist h2 { color: #fff; }
-    .waitlist p { opacity: 0.9; }
-    form { max-width: 420px; margin: 26px auto 0; display: flex; flex-direction: column; gap: 12px; }
-    input[type="email"] {
-      width: 100%; padding: 14px 16px; border: none; border-radius: 10px; font-size: 1.05em;
-      font-family: inherit;
-    }
-    button {
-      background: var(--leaf); color: #fff; padding: 14px 30px; border: none;
-      border-radius: 10px; font-size: 1.1em; font-weight: 800; cursor: pointer;
-      font-family: inherit; transition: transform .15s ease;
-    }
-    button:hover { transform: translateY(-2px); }
-    .fine { font-size: 0.85em; opacity: 0.75; margin-top: 14px; }
  
     /* Footer */
     footer { background: #0e3535; color: #cfe0de; text-align: center; padding: 36px 20px; }
@@ -150,7 +134,7 @@
     footer p { margin: 4px 0; font-size: 0.9em; }
  
     @media (prefers-reduced-motion: reduce) {
-      .badge, button { transition: none; }
+      .badge { transition: none; }
     }
  
     .social-links {
@@ -186,7 +170,7 @@
     <img class="logo" src="landing-page-logo-512x512.png" alt="My Pantry Hero logo">
     <p class="wordmark">My Pantry Hero</p>
     <h1>Meal plans from what you <span class="hl">already have</span>.</h1>
-    <p class="tagline">Waste less. Eat better. Save money. Turn your pantry, fridge and freezer into a week of meals — in seconds.</p>
+    <p class="tagline">Waste less. Eat better. Save money. Turn your pantry, fridge and freezer into meals — in seconds.</p>
 
     <div class="badges">
       <a class="badge-img" href="https://play.google.com/store/apps/details?id=com.mypantryhero.app" target="_blank" rel="noopener" aria-label="Get it on Google Play">
@@ -202,7 +186,7 @@
   <section class="how">
     <div class="wrap">
       <p class="kicker">How it works</p>
-      <h2>Three steps to a full week of meals</h2>
+      <h2>Three steps to your next meal</h2>
       <p class="lede">No more staring at a full pantry with no idea what to cook. My Pantry Hero does the thinking for you.</p>
       <div class="steps">
         <div class="step">
@@ -232,10 +216,14 @@
       <div class="features-grid">
         <div class="feature"><span class="emoji">🥦</span><h3>Smart pantry management</h3><p>20 ingredient categories with search and availability tracking.</p></div>
         <div class="feature"><span class="emoji">🍽</span><h3>Personalised meal plans</h3><p>Built from YOUR ingredients — not a generic recipe database.</p></div>
-        <div class="feature"><span class="emoji">🎯</span><h3>Smart variety</h3><p>Never get the same meal twice in a row.</p></div>
+        <div class="feature"><span class="emoji">🎯</span><h3>Smart variety</h3><p>Avoids repeating your recent meals, so dinner stays interesting.</p></div>
         <div class="feature"><span class="emoji">📖</span><h3>Save your favourites</h3><p>Build your own collection, add your own photos and notes.</p></div>
+        <div class="feature"><span class="emoji">📁</span><h3>Recipe folders</h3><p>Organise your saved recipes into folders, with some ready-made ones to start you off.</p></div>
+        <div class="feature"><span class="emoji">🛒</span><h3>Shopping list</h3><p>Keep track of what you still need to buy.</p></div>
         <div class="feature"><span class="emoji">📤</span><h3>Share with anyone</h3><p>Send full recipes to friends and family in one tap.</p></div>
         <div class="feature"><span class="emoji">⏱</span><h3>Fits your schedule</h3><p>Set cook time limits so every meal fits your day.</p></div>
+        <div class="feature"><span class="emoji">🌙</span><h3>Light or dark mode</h3><p>Choose the look that is easiest on your eyes.</p></div>
+        <div class="feature"><span class="emoji">🥗</span><h3>Your dietary needs</h3><p>Choose Halal, Kosher, Hindu, Vegan, Vegetarian, Gluten-free, Dairy-free, Egg-free, Soy-free, Nut or Shellfish allergy, Diabetic friendly, Low sodium or Low cholesterol. Always check labels yourself.</p></div>
       </div>
     </div>
   </section>
@@ -246,14 +234,14 @@
       <h2>A look inside the app</h2>
       <p class="lede">Designed to be simple, calm and quick — from pantry to plate.</p>
       <div class="shot-row">
-        <div class="shot"><img src="screenshot-1.png" alt="Welcome screen"></div>
-        <div class="shot"><img src="screenshot-2.png" alt="Pantry categories"></div>
-        <div class="shot"><img src="screenshot-3.png" alt="Generate meal plan"></div>
-        <div class="shot"><img src="screenshot-4.png" alt="This weeks meals"></div>
-        <div class="shot"><img src="screenshot-5.png" alt="Saved recipes"></div>
-        <div class="shot"><img src="screenshot-6.png" alt="Saved recipe card"></div>
-        <div class="shot"><img src="screenshot-7.png" alt="Dietary restrictions"></div>
-        <div class="shot"><img src="screenshot-8.png" alt="Subscription page"></div>
+        <div class="shot"><img src="screenshot-1.png" alt="Welcome screen" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-2.png" alt="Pantry categories" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-3.png" alt="Generate meal plan" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-4.png" alt="This week's meals" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-5.png" alt="Saved recipes" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-6.png" alt="Saved recipe card" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-7.png" alt="Dietary restrictions" width="220" height="391" loading="lazy"></div>
+        <div class="shot"><img src="screenshot-8.png" alt="Subscription page" width="220" height="391" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -271,34 +259,25 @@
       <li>Each token creates one recipe</li>
       <li>Meal tokens reset every day</li>
       <li>Save up to 50 recipes</li>
+      <li>Organise recipes into folders</li>
       <li>Notes, photos, scaling &amp; sharing</li>
     </ul>
   </div>
   <div class="tier premium">
     <h3>Sous Chef</h3>
-    <p class="price">R59.99p/mo</p>
+    <p class="price">R59.99 per month</p>
     <ul>
       <li>7 meal tokens per day</li>
       <li>Everything in Home Cook</li>
       <li>Unlimited saved recipes</li>
-      <li>Our most advanced AI chef</li>
+      <li>More recipe folders</li>
     </ul>
   </div>
 </div>
+      <p class="lede" style="margin: 28px 0 0;">Recipes are generated by AI and can contain mistakes. Always check the ingredients and package labels, especially if you have an allergy or medical condition. Not medical or dietary advice.</p>
     </div>
   </section>
 
-  <section class="waitlist" id="waitlist">
-    <div class="wrap">
-      <h2>Be the first to know</h2>
-      <p>Join the waitlist and we'll let you know when we launch on the App Store.</p>
-      <form action="https://formspree.io/f/xyzronzk" method="POST">
-        <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address">
-        <button type="submit">Sign me up</button>
-      </form>
-      <p class="fine">No spam, ever.</p>
-    </div>
-  </section>
 
   <footer>
     <nav>
